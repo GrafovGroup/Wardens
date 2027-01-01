@@ -1,0 +1,47 @@
+managers property-management gestion-immobiliere building plans training parking software emergency kits
+Property managers and condo boards|Gestion immobilière et copropriétés
+When an office tenant changes floors, check who owns the plan revisions and who communicates with occupants.|Lorsqu’un locataire change d’étage, déterminez qui révise les plans et qui communique avec les occupants.
+For a mixed-use building, separate common areas from tenant spaces in the brief. List changes to visitor parking and staff briefings alongside the drawing revisions.|Pour un immeuble mixte, distinguez les espaces communs des locaux loués. Notez les changements au stationnement des visiteurs et aux formations en plus des révisions des dessins.
+Occupancy changes;Common areas;Tenant contacts by role;Board review date|Changements d’occupation;Espaces communs;Interlocuteurs par rôle;Réunion du conseil
+
+industrial warehouses-construction entrepots-chantiers watch drills watch training plans
+Warehouses and construction|Entrepôts et chantiers
+A warehouse adding a night shift needs more than a second copy of the day-shift schedule.|Un entrepôt qui ajoute un quart de nuit doit aller au-delà d’une copie de l’horaire de jour.
+Separate training cohorts by shift. If construction is underway, identify each handover stage and agree when the plan needs review. Discuss scheduled interruptions privately with the responsible site lead.|Répartissez les groupes par quart. En chantier, précisez chaque étape de livraison et les moments de révision du plan. Traitez des interruptions planifiées en privé avec le responsable.
+Shift count;Construction stages;Group sizes;Target handover|Quarts;Étapes des travaux;Taille des groupes;Livraison prévue
+
+care care-hospitality soins-hebergement chair chairs response training
+Care facilities and hospitality|Soins et hébergement
+A residence replacing equipment across several wings needs a site assessment and a staff training plan.|Une résidence qui renouvelle son équipement dans plusieurs ailes doit prévoir une évaluation des lieux et une formation.
+Compare storage, operator instruction and refresher coverage by wing. Discuss individual assistance needs only through the facility’s confidential process. Use aggregate counts for procurement.|Comparez rangement, formation et perfectionnement par aile. Traitez les besoins individuels uniquement selon le processus confidentiel de l’établissement. Utilisez des totaux pour les achats.
+Wings and floors;Equipment count;Shift coverage;Training language|Ailes et étages;Quantités;Quarts à couvrir;Langue
+
+campus education education meeting annual software drills
+Schools and campuses|Écoles et campus
+A semester change can affect room use, team assignments and training records across several buildings.|Un changement de session peut modifier les locaux, les responsabilités et les registres de plusieurs bâtiments.
+Use one reporting format for every building and keep a local contact for each. Compare the orientation calendar against planned drills to identify groups needing a separate briefing.|Adoptez un rapport commun et un responsable par bâtiment. Comparez le calendrier d’accueil aux exercices pour repérer les groupes à former séparément.
+Building count;Term dates;Staff changes;Reporting format|Bâtiments;Dates de session;Changements de personnel;Format du rapport
+
+municipal municipalities municipalites tower multi field employers plans recruit parking kits emergency
+Municipal and public facilities|Établissements municipaux et publics
+An invitation to quote for libraries and maintenance depots should show where the deliverables differ.|Une demande de prix visant des bibliothèques et des ateliers doit distinguer les livrables de chaque type de bâtiment.
+Specify a common reporting standard and separate optional training, travel and equipment. Ask bidders to identify the scope included in a pilot before pricing the remaining sites.|Prévoyez des rapports uniformes et séparez formation facultative, déplacements et matériel. Faites préciser la portée du projet pilote avant de chiffrer les autres sites.
+Public reference;Site categories;Optional items;Deadline with time zone|Référence publique;Types de sites;Options;Échéance et fuseau horaire
+
+parks parks-field-operations parcs-terrain field field apparel employers jobs recruit
+Parks and field operations|Parcs et travail de terrain
+Work backwards from the seasonal opening date to schedule kit delivery and uniform fitting.|Partez de la date d’ouverture saisonnière pour planifier la livraison des trousses et l’essayage.
+A crew working at two trailheads may share optics but need separate weather gear. Assign shared equipment to locations and order clothing by size totals. Keep recruitment separate from purchasing.|Une équipe répartie sur deux sentiers peut partager des jumelles, mais avoir des vêtements individuels. Attribuez le matériel commun aux sites et commandez par taille. Séparez recrutement et achats.
+Season;Crew count;Shared gear;Remote delivery|Saison;Effectif;Matériel commun;Livraison éloignée
+
+transition property-transitions transition-immobiliere vacant vacant security watch
+Property transitions|Transition immobilière
+When management changes between tenants, agree who receives the final inspection record.|Entre deux locataires, précisez qui reçoit le dernier rapport de visite lors du changement de gestion.
+A renovation may overlap with a vacant period. Distinguish routine building checks from work supervised by the contractor and confirm the handover in writing.|Une rénovation peut coïncider avec une période d’inoccupation. Distinguez les visites normales des travaux supervisés par l’entrepreneur et confirmez le transfert par écrit.
+Building type;Report owner;Outstanding repairs;Handover responsibilities|Type d’immeuble;Responsable du rapport;Réparations en attente;Responsabilités
+
+distributed distributed-teams equipes-reparties cyber cyber software response
+Distributed teams|Équipes réparties
+When a regional coordinator changes, update both building responsibilities and access to shared systems.|Lors d’un changement de coordination régionale, revoyez les responsabilités locales et les accès aux systèmes partagés.
+For example, name a backup for the training register and a separate contact for domain renewals. Review which reports each role actually needs without sharing login details.|Prévoyez un substitut pour les registres de formation et un responsable des noms de domaine. Déterminez les rapports nécessaires sans communiquer de données de connexion.
+Regions;Record owners;Reporting language;Continuity review|Régions;Responsables des registres;Langue;Révision de la continuité

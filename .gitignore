@@ -1,0 +1,9 @@
+dist/
+.env
+.env.*
+!.env.example
+*.zip
+*.tar*
+.DS_Store
+node_modules/
+*.log

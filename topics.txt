@@ -1,0 +1,77 @@
+plans fire-safety-plans plans-securite-incendie maps review training maps annual
+Fire safety plans|Plans de sécurité incendie
+Create a first plan, review one you inherited or update it after renovations. A change in tenant use and a new building are different assignments.|Créez un premier plan, révisez celui dont vous avez hérité ou mettez-le à jour après des travaux. Un changement d’usage et un nouvel immeuble exigent des mandats différents.
+Ask for separate prices for the site visit, document revision, diagrams and staff briefing. For construction, identify the stage and handover date. Confirm who handles professional review, submission and requested changes with the local authority. Approval is a separate decision.|Faites chiffrer séparément la visite, la rédaction, les schémas et la formation. Sur un chantier, précisez la phase et la date de livraison. Confirmez qui assure la révision professionnelle, le dépôt et les corrections auprès de l’autorité locale. L’approbation est une décision distincte.
+Property use and floor count;Date of last plan;Changes since review;Drawing formats and deadline|Usage et nombre d’étages;Date du dernier plan;Changements depuis la révision;Formats et échéance
+
+response emergency-response-plans plans-mesures-urgence meeting emergency software cyber
+Emergency response plans|Plans de mesures d’urgence
+Compare a corporate policy with the local responsibilities of each facility. Start with the disruptions your team needs to plan for.|Comparez la politique générale aux responsabilités de chaque établissement. Commencez par les perturbations à prévoir.
+For a power interruption, for example, agree which decisions belong to building management and which belong to the tenant. Assign an owner for each local annex and test the communication process during a planned exercise.|Pour une panne de courant, par exemple, précisez les décisions qui relèvent du gestionnaire ou du locataire. Désignez un responsable par annexe locale et évaluez les communications lors d’un exercice planifié.
+Scenario categories;Local decision makers;Communication formats;Next exercise|Types de scénarios;Décideurs locaux;Formats de communication;Prochain exercice
+
+maps evacuation-maps plans-evacuation building plans review drills
+Evacuation maps|Plans d’évacuation
+Distinguish a posted diagram from the full building plan. Count unique drawing versions separately from printed copies.|Distinguez le schéma affiché du plan complet. Comptez les versions distinctes et les copies imprimées séparément.
+A single floor can require several orientations. Confirm who checks each placement on site, who maintains the master drawing and whether the quote includes translation, frames and installation. Arrange a private exchange for drawings.|Un étage peut nécessiter plusieurs orientations. Confirmez qui vérifie les emplacements, qui tient à jour le dessin maître et si le prix comprend traduction, cadres et installation. Échangez les dessins en privé.
+Floor count;Number of placements;Languages and formats;Installation and revisions|Nombre d’étages;Nombre d’emplacements;Langues et formats;Installation et révisions
+
+drills fire-drill-services exercices-evacuation-supervises drill drillguide training annual
+Fire drill coordination|Coordination des exercices d’évacuation
+Decide whether the next exercise will assess a single shift, several departments or the entire property.|Décidez si le prochain exercice vise un quart, plusieurs services ou tout l’immeuble.
+Set the objective with the site lead. Agree who handles coordination, observation and reporting under the site’s approved arrangements. Include a debrief, an action owner and a review date in the deliverables.|Fixez l’objectif avec le responsable du site. Convenez de la coordination, de l’observation et du rapport selon les dispositions approuvées. Prévoyez un bilan, un responsable du suivi et une date de révision.
+Scope and shifts;Observer roles;Report format;Follow-up date|Portée et quarts;Rôles des observateurs;Format du rapport;Date de suivi
+
+annual annual-safety-programs programmes-annuels-securite tower plans software drills
+Annual safety programs|Programmes annuels de sécurité
+Compare a one-time document review with a calendar of reviews, training and exercises.|Comparez la révision ponctuelle d’un document à un calendrier de révisions, de formations et d’exercices.
+A single assignment may suit one tenant change. Multiple properties may benefit from a rolling schedule with a common report. Agree what triggers additional work. Check actual review intervals for each property with the responsible authority.|Une intervention ponctuelle peut suffire lors d’un changement de locataire. Pour plusieurs immeubles, prévoyez un calendrier échelonné et un rapport commun. Précisez ce qui déclenche des travaux supplémentaires. Validez les intervalles avec l’autorité compétente.
+Sites and review windows;Included visits;Extra work rates;Renewal decision date|Sites et périodes de révision;Visites comprises;Tarif des extras;Date de renouvellement
+
+chairs evacuation-chairs chaises-evacuation chair chairguide kits training
+Evacuation chairs|Chaises d’évacuation
+Compare a chair-only purchase with a package that includes storage, delivery and operator instruction.|Comparez l’achat de la chaise seule à une offre comprenant rangement, livraison et formation.
+Ask the supplier to document intended use, rated load, dimensions and operator requirements for each model. Arrange a qualified assessment of the proposed setting before selecting equipment. Track accessories and shipping separately by building.|Demandez au fournisseur de documenter l’usage prévu, la charge nominale, les dimensions et le personnel requis pour chaque modèle. Faites évaluer les lieux par une personne qualifiée avant le choix. Ventilez accessoires et livraison par immeuble.
+Units and buildings;Cabinets or covers;Operator training;Warranty and maintenance|Unités et immeubles;Armoires ou housses;Formation des opérateurs;Garantie et entretien
+
+extinguisher fire-extinguisher-training formation-utilisation-extincteurs class training drills emergency
+Fire extinguisher training|Formation sur les extincteurs
+Compare classroom awareness with a supervised practical session. Identify the audience and learning objective before choosing a format.|Comparez une séance de sensibilisation à une séance pratique supervisée. Précisez le public et les objectifs avant de choisir.
+For several shifts, ask about repeated sessions, maximum group size, language and equipment included. Confirm the instructor’s qualifications, space requirements and any prerequisites. Obtain a separate price for equipment purchases.|Pour plusieurs quarts, vérifiez les répétitions, la taille maximale des groupes, la langue et le matériel inclus. Confirmez les compétences, l’espace requis et les préalables. Faites chiffrer l’achat de matériel séparément.
+Group count;Delivery format;Language and shifts;Materials and attendance records|Nombre de groupes;Formule;Langue et quarts;Matériel et feuilles de présence
+
+jobs recruitment/careers recrutement/carrieres careers recruit employers
+Parks and corrections careers|Carrières dans les parcs et les services correctionnels
+Park wardens, visitor services staff and provincial conservation officers work under different mandates. Look for the employer and exact classification in each posting.|Les gardes de parc, les employés des services aux visiteurs et les agents de protection de la nature ont des mandats différents. Vérifiez l’employeur et la classification dans l’avis.
+A correctional officer position differs from an institutional warden’s management role. Check language, location, screening and deadlines with the employer. Wardens.ca is independent and does not accept applications on an agency’s behalf.|Un poste d’agent correctionnel diffère de la direction d’un établissement. Validez la langue, le lieu, la sélection et les dates auprès de l’employeur. Wardens.ca est indépendant et ne reçoit aucune candidature au nom d’un organisme.
+Official posting;Minimum criteria;Documents required by employer;Closing date and time zone|Offre officielle;Critères minimaux;Documents exigés par l’employeur;Échéance et fuseau horaire
+
+employers recruitment/employers recrutement/employeurs meeting recruit jobs field
+Workforce planning for employers|Planification des effectifs
+For a seasonal team, work backwards from the first shift. For permanent positions, separate the appointment date from the training period.|Pour une équipe saisonnière, partez du premier quart. Pour les postes permanents, distinguez la date de nomination de la formation.
+Write a role description, name the organization responsible for selection and identify which checks it handles. Confirm hiring authority and any provider requirements before outsourcing. Keep all candidate records with the authorized employer.|Décrivez le poste, désignez l’organisme responsable de la sélection et précisez les vérifications. Confirmez les autorisations et exigences avant toute sous-traitance. Confiez les dossiers des candidats à l’employeur autorisé.
+Role family;Region and language;Headcount;Start and training dates|Catégorie de poste;Région et langue;Nombre de postes;Dates de début et de formation
+
+roles guides/warden-roles guides/roles-evacuation drill training drills kits
+Who does what during a drill?|Qui fait quoi lors d’un exercice?
+Start with the role names used in your own building. A workplace warden may have an assigned area. A floor warden’s area may be a single storey, while a chief warden may coordinate several teams.|Utilisez les titres de votre immeuble. Un responsable peut avoir une zone attitrée. Un responsable d’étage peut couvrir un seul niveau et un responsable en chef peut coordonner plusieurs équipes.
+A planned fire watch is a different assignment. Review responsibilities and alternates with the site lead rather than assuming duties from a vest label. Record questions for the next briefing.|La surveillance incendie est un mandat distinct. Validez les tâches et les substituts avec la direction du site sans vous fier à l’inscription sur le dossard. Notez les questions pour la prochaine séance.
+Role title;Scope in the current plan;Alternate coverage;Training questions|Titre;Portée au plan actuel;Substituts;Questions de formation
+
+drillguide guides/plan-a-drill guides/preparer-exercice class drills roles annual
+Planning a fire drill|Préparer un exercice d’évacuation
+Choose one question to answer in your debrief. For example, did each shift receive the revised briefing?|Choisissez une question pour le bilan. Par exemple, chaque quart a-t-il reçu les consignes révisées?
+Before the event, confirm the approved process and notifications with the person responsible. Give observers the same reporting sheet. Afterwards, sort findings into document, equipment and training issues and assign follow-up dates.|Avant l’exercice, validez les procédures et les avis auprès du responsable. Donnez la même grille aux observateurs. Classez ensuite les constats par document, équipement ou formation et fixez les dates de suivi.
+Exercise objective;Approvals and notifications;Observation notes;Action owner and deadline|Objectif;Approbations et avis;Observations;Responsable et échéance
+
+review guides/plan-review guides/revision-plan review plans maps response
+Preparing for a plan review|Préparer la révision du plan
+Find the latest accepted copy and separately identify draft or superseded versions. Record which documents have changed since the last review.|Repérez la dernière copie acceptée et distinguez les brouillons des versions périmées. Notez les documents modifiés depuis la dernière révision.
+List any renovations, tenant changes and findings from prior drills. Ask who will verify drawings, prepare revisions and coordinate submission. Do not send floor plans through a general enquiry form.|Dressez la liste des rénovations, des changements de locataires et des constats. Demandez qui vérifiera les dessins, rédigera les mises à jour et coordonnera le dépôt. Ne transmettez aucun plan par formulaire général.
+Document title and date;Change log;Open actions;Responsible reviewer|Titre et date;Historique;Mesures en attente;Responsable de la révision
+
+chairguide guides/compare-chair-quotes guides/comparer-soumissions-chaises chair chairs training kits
+Comparing evacuation chair quotes|Comparer les soumissions de chaises
+Normalize quotes to the same number of chairs and buildings. A low equipment price can leave out storage or a second delivery.|Comparez les offres pour un même nombre de chaises et d’immeubles. Un prix bas peut exclure le rangement ou une deuxième livraison.
+Request a manufacturer sheet and an itemized quote from each supplier. Record warranty exclusions, maintenance costs, language of instruction and how new staff will be trained. Flag any missing information before comparing totals.|Demandez une fiche du fabricant et une offre détaillée à chaque fournisseur. Notez les exclusions de garantie, l’entretien, la langue et la formation des recrues. Relevez les omissions avant de comparer les totaux.
+Model and documented fit;Unit price and freight;Storage and accessories;Instruction and follow-up|Modèle et compatibilité documentée;Prix unitaire et transport;Rangement et accessoires;Formation et suivi

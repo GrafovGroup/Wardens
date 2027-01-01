@@ -1,0 +1,108 @@
+training fire-warden-training formation-responsables-evacuation drill roles drills kits extinguisher
+Fire warden training|Formation des responsables d’évacuation
+Build the session around the people who cover each floor and shift. Start with the duties in your own building plan.|Préparez la séance en fonction des responsables de chaque étage et de chaque quart. Partez des tâches prévues au plan de l’immeuble.
+First session or refresher?|Initiation ou mise à jour?
+A new team needs a role briefing and a chance to ask questions about its site. Returning teams can focus on changes since the last drill. Include alternates and choose a language for each group.|Une nouvelle équipe doit comprendre les rôles et pouvoir poser des questions sur les lieux. Pour une mise à jour, ciblez les changements depuis le dernier exercice. Incluez les substituts et précisez la langue de chaque groupe.
+What will you receive?|Que remettre aux participants?
+Ask who teaches the session, what prerequisites apply and how learning is assessed. Attendance, course completion and a recognized credential are different records. Check the issuer before specifying certification.|Vérifiez qui donne la séance, les préalables et le mode d’évaluation. Une présence, une attestation de cours et une qualification reconnue sont trois choses distinctes. Vérifiez l’organisme émetteur.
+Participants per shift;Training language and format;Existing plan and recent changes;Attendance record or assessment|Participants par quart;Langue et formule;Plan actuel et changements;Registre des présences ou évaluation
+
+emergency workplace-emergency-preparedness preparation-urgences-milieu-travail review plans response maps drills annual
+Workplace emergency preparedness|Préparation aux urgences en milieu de travail
+A tenant move, a new shift or a renovation can affect more than one document. Decide what needs to change before commissioning a rewrite.|Un déménagement, un nouveau quart ou des travaux peuvent toucher plusieurs documents. Déterminez ce qui change avant de tout refaire.
+Choose the document|Choisir le bon document
+A fire safety plan covers the building’s fire arrangements. An emergency response plan can address other disruptions. Wall maps communicate a smaller set of location-specific details. List each deliverable separately.|Le plan de sécurité incendie décrit les dispositions du bâtiment en cas d’incendie. Le plan de mesures d’urgence peut couvrir d’autres perturbations. Les plans muraux présentent des renseignements propres au lieu. Distinguez les livrables.
+Close the review loop|Assurer le suivi
+Record the document version, person responsible, next review and any actions from the last exercise. Decide who keeps the master file and replaces outdated copies.|Notez la version, le responsable, la prochaine révision et les mesures issues du dernier exercice. Désignez la personne qui garde le fichier maître et remplace les copies périmées.
+Document and revision date;Reason for review;Action owner and due date;Close-out evidence|Document et date de révision;Motif de révision;Responsable et échéance;Preuve de réalisation
+
+kits fire-warden-supplies equipement-responsables-evacuation kits chairs training apparel
+Fire warden kits and supplies|Trousses et fournitures d’évacuation
+Count what each role needs on a working shift before ordering identical kits for every floor.|Calculez les besoins de chaque responsable par quart avant de commander des trousses identiques pour tous les étages.
+Build a role list|Dresser la liste des rôles
+Separate shared items from individually assigned vests, armbands and bags. Confirm label wording in English and French, sizes and quantities by role. Keep evacuation chairs on a separate equipment list.|Distinguez le matériel partagé des dossards, brassards et sacs individuels. Confirmez les inscriptions en français et en anglais, les tailles et les quantités par rôle. Dressez une liste distincte pour les chaises.
+Plan replenishment|Prévoir le réapprovisionnement
+Compare a complete replacement with a top-up order. Ask for a contents list, spare quantities and the cost of replacing individual components without buying a full kit.|Comparez le remplacement complet avec une commande d’appoint. Demandez la liste du contenu, les quantités de réserve et le prix de remplacement de chaque article.
+Role and label;Item and size;On hand and needed;Replacement date|Rôle et inscription;Article et taille;En stock et quantité requise;Date de remplacement
+
+watch fire-watch-services surveillance-incendie watch emergency security vacant
+Fire watch planning|Planifier une surveillance incendie
+For planned work only. A fire watch assignment is separate from staff training or a building evacuation exercise.|Pour les travaux planifiés seulement. La surveillance incendie est distincte de la formation du personnel et des exercices d’évacuation.
+Identify the reason|Préciser le contexte
+Construction, maintenance and a scheduled system interruption can involve different responsibilities. Before arranging coverage, confirm the scope with the site lead and the relevant local authority.|Un chantier, des travaux d’entretien et une interruption planifiée peuvent impliquer des responsabilités différentes. Confirmez le mandat auprès du responsable du site et de l’autorité locale compétente.
+Define the handover|Définir la relève
+Ask a qualified provider to document the coverage window, qualifications, reporting format and who confirms the end of the assignment. Share operational details through an agreed private channel.|Demandez à un fournisseur qualifié de préciser la période de couverture, les compétences, le rapport et la personne qui confirme la fin du mandat. Échangez les détails opérationnels en privé.
+Municipality and type of site;Nature of scheduled work;Coverage duration;Reporting and handover owner|Municipalité et type de site;Nature des travaux;Durée de la couverture;Responsable des rapports et de la relève
+
+software emergency-management-software logiciels-gestion-urgences software annual training cyber
+Emergency management software|Logiciels de gestion des urgences
+Use a sample building to compare how different systems handle plans, training records and follow-up work.|Utilisez un immeuble fictif pour comparer la gestion des plans, des formations et des suivis dans plusieurs logiciels.
+Test a real workflow|Tester un scénario concret
+Ask each vendor to revise a plan, assign a substitute warden, record a training session and close a drill finding. Use fictional records. Check what a regional manager can see across several sites.|Demandez à chaque fournisseur de réviser un plan, de désigner un substitut, de consigner une formation et de clore une mesure corrective. Utilisez des données fictives. Vérifiez la vue régionale.
+Compare the exit costs|Comparer les coûts de sortie
+Request a bilingual report, the document history and a sample export. Check whether implementation, administrator seats, support, data hosting and export fees are included.|Demandez un rapport bilingue, l’historique et un exemple d’exportation. Vérifiez les frais de mise en œuvre, de comptes administratifs, de soutien, d’hébergement et d’exportation.
+Sites and administrators;Access by role;French and English reporting;Export and renewal terms|Sites et administrateurs;Accès par rôle;Rapports en français et en anglais;Exportation et renouvellement
+
+security security-mobile-patrol gardiennage-patrouille-mobile patrol vacant parking watch
+Security and mobile patrol|Gardiennage et patrouille mobile
+Compare the work that needs a continuous presence with the work that can be documented during a site visit.|Distinguez les tâches qui exigent une présence continue de celles qui peuvent être consignées lors d’une visite.
+Fixed post or mobile visit?|Poste fixe ou visite mobile?
+A staffed reception post and a visit to a closed property have different costs. Ask bidders to separate staffing hours, travel, reporting and additional call charges.|Un poste à l’accueil et une visite d’un immeuble fermé ont des coûts différents. Faites ventiler les heures, les déplacements, les rapports et les frais d’appels supplémentaires.
+Check the contracting party|Vérifier le cocontractant
+Identify the business signing the agreement and check its authorization for the work and province. Request a redacted sample report. Keep routines and access instructions private.|Identifiez l’entreprise signataire et vérifiez son autorisation pour le mandat et la province. Demandez un exemple de rapport caviardé. Gardez les consignes d’accès et les horaires confidentiels.
+Property category;Purpose of coverage;Vendor authorization;Sample report and exceptions|Catégorie d’immeuble;But du mandat;Autorisation du fournisseur;Modèle de rapport et exceptions
+
+vacant vacant-property-protection protection-immeubles-vacants vacant security watch annual
+Vacant property protection|Protection des immeubles vacants
+Set a clear record of visits while a property changes tenants, awaits renovation or moves to a new owner.|Prévoyez un registre des visites entre deux locataires, avant une rénovation ou lors d’un changement de propriétaire.
+Start with written expectations|Partir des exigences écrites
+Ask the owner and insurer what evidence they expect. Compare a condition report with an ongoing inspection log. Confirm the frequency in writing with the responsible parties.|Vérifiez les preuves demandées par le propriétaire et l’assureur. Comparez le constat de l’état des lieux au registre de visites. Confirmez la fréquence par écrit avec les parties responsables.
+Specify the final report|Préciser le rapport final
+Agree on the report recipients, how unresolved items are assigned and when management responsibility transfers. Leave addresses, access codes and vacancy dates off public forms.|Convenez des destinataires, du suivi des points ouverts et du transfert des responsabilités. Ne saisissez ni adresse, ni code d’accès, ni date d’inoccupation dans un formulaire public.
+Property type;Evidence requested;Report recipient role;Handover criteria|Type d’immeuble;Preuves demandées;Fonction du destinataire;Critères de transfert
+
+parking parking-management-enforcement gestion-controle-stationnement parking security vacant technology
+Parking management|Gestion du stationnement
+Separate a permit problem from a signage, visitor access or enforcement question before comparing parking programs.|Distinguez un problème de permis d’une question de signalisation, d’accès des visiteurs ou de contrôle avant de comparer les programmes.
+Map the users|Identifier les usagers
+Count resident, employee and visitor spaces by lot. Identify who approves permits and how changes reach occupants. A garage may need a different process from an open surface lot.|Comptez les places réservées aux résidents, aux employés et aux visiteurs. Identifiez qui approuve les permis et informe les occupants. Un garage et un stationnement extérieur peuvent exiger des processus différents.
+Define the limits|Préciser les limites
+Clarify management authority and municipal requirements before any enforcement arrangement. For payments or disputes use the issuer named on the notice. Wardens does not process tickets.|Vérifiez les pouvoirs de gestion et les exigences municipales avant toute entente de contrôle. Pour un paiement ou une contestation, communiquez avec l’émetteur de l’avis. Wardens ne traite pas les constats.
+Municipality and lot type;Approximate spaces;Permit and visitor policy;Review and reporting process|Municipalité et type de stationnement;Nombre de places;Politique de permis et de visites;Révision et rapports
+
+field conservation-wildlife-equipment equipement-conservation-faune field apparel kits parks
+Conservation and field equipment|Équipement de terrain et de conservation
+Prepare a seasonal kit for park staff, environmental crews or a municipal trail team.|Préparez une trousse saisonnière pour les employés de parc, les équipes en environnement ou les responsables de sentiers.
+What travels with each person?|Que transporte chaque personne?
+List personal weather protection, field notebooks and carrying bags separately from shared optics and storage. Compare packed weight, durability and care instructions using supplier sheets.|Séparez les vêtements, les carnets et les sacs personnels des jumelles et du rangement partagés. Comparez le poids, la durabilité et les consignes d’entretien à partir des fiches du fournisseur.
+What stays at the base?|Que garder au dépôt?
+Allow for shared spares, seasonal returns and an inventory owner. Confirm the delivery window for remote locations and the cost of sending replacements.|Prévoyez les pièces de réserve, les retours saisonniers et un responsable de l’inventaire. Confirmez les délais en région éloignée et les frais de remplacement.
+Terrain and season;Number of field staff;Personal and shared quantities;Delivery region|Terrain et saison;Effectif sur le terrain;Quantités individuelles et partagées;Région de livraison
+
+cyber cybersecurity-brand-protection cybersecurite-protection-marque cyber software response employers
+Cybersecurity and brand protection|Cybersécurité et protection de marque
+Give staff a clear point of contact for questions about business accounts, email and brand impersonation.|Indiquez au personnel à qui s’adresser pour les comptes professionnels, le courriel et les usurpations de marque.
+Assign account ownership|Attribuer les responsabilités
+Identify the roles responsible for domain renewals, shared mailboxes and account changes when staff leave. Include a backup contact and a date to review the list.|Attribuez les renouvellements de domaines, les boîtes partagées et les changements de comptes lors des départs. Prévoyez une personne substitut et une date de révision.
+Set a reporting route|Définir un canal de signalement
+Document who receives suspected impersonation reports and who contacts the relevant platform. This planning guide has no incident response service. Never submit credentials, security codes or incident files here.|Précisez qui reçoit les signalements et communique avec la plateforme concernée. Ce guide ne fournit pas d’intervention en cas d’incident. Ne transmettez ici aucun mot de passe, code ou dossier d’incident.
+Account owner roles;Backup coverage;Staff awareness session;Reporting contact and review date|Responsables des comptes;Remplacement;Séance de sensibilisation;Contact et date de suivi
+
+recruit recruitment recrutement careers jobs employers
+Parks and corrections recruitment|Recrutement dans les parcs et les services correctionnels
+Looking for work or planning a new position? Choose a route below. Wardens.ca is independent of public hiring authorities.|Vous cherchez un emploi ou préparez un nouveau poste? Choisissez votre parcours. Wardens.ca est indépendant des organismes publics d’embauche.
+For candidates|Pour les candidats
+Check job titles and the official application process directly with the hiring organization. No purchase, résumé upload or Wardens account is required.|Vérifiez les titres et les démarches auprès de l’organisme qui recrute. Aucun achat, envoi de CV ou compte Wardens n’est requis.
+For employers|Pour les employeurs
+Start with the job family, number of appointments and season. Distinguish temporary field coverage from a permanent institutional role.|Définissez la catégorie, le nombre de postes et la saison. Distinguez un besoin temporaire sur le terrain d’un poste permanent en établissement.
+Hiring authority;Role family;Language;Application deadline|Organisme responsable;Catégorie de poste;Langue;Date limite
+
+apparel outdoor-tactical-apparel vetements-plein-air-tactiques apparel field kits parks
+Outdoor and tactical apparel|Vêtements de plein air et tactiques
+Build a team order by role, weather and size without circulating personal staff details.|Préparez une commande par rôle, météo et taille sans diffuser les renseignements personnels du personnel.
+Choose the layers|Choisir les couches
+Compare base layers, work trousers, weather shells and outerwear. Ask for garment measurements, a sample size run and documentation for any required performance rating.|Comparez les couches de base, les pantalons de travail, les coquilles et les manteaux. Demandez les mesures, des échantillons de tailles et la documentation des niveaux de performance requis.
+Before decoration|Avant la personnalisation
+Confirm artwork permissions, bilingual wording and stitch placement on a sample. Agree on returns for plain and customized items and minimums for future reorders.|Validez les droits, les inscriptions bilingues et la broderie sur un échantillon. Vérifiez les retours pour les articles vierges ou personnalisés et les minimums de réapprovisionnement.
+Style and colour;Quantity per size;Approved artwork;Sample and delivery dates|Modèle et couleur;Quantité par taille;Visuel approuvé;Dates d’échantillon et de livraison
+

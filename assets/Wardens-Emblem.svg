@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="116 314 257 166" width="257" height="166" role="img" aria-label="Wardens">
+  <title>Wardens</title>
+  <g id="folded-plan" fill="#102747">
+    <path id="left-wing" fill="#E53935" d="M118 316L183 360V478L118 434Z"/>
+    <path id="left-fold" d="M187 360L243 316V434L187 478Z"/>
+    <path id="right-fold" d="M247 316L303 360V478L247 434Z"/>
+    <path id="right-wing" fill="#E53935" d="M307 360L371 316V434L307 478Z"/>
+  </g>
+  
+</svg>
