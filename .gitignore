@@ -7,3 +7,6 @@ dist/
 .DS_Store
 node_modules/
 *.log
+
+# Local hosting metadata and installed dependencies
+.openai/
