@@ -23,7 +23,7 @@ node verify.mjs
 node test-planner.mjs
 ```
 
-Serve only the generated dist/ directory at the web root. The default build disables indexing. Without WARDENS_FORM, visitors can prepare, print and copy a request. No message is sent. Live delivery requires a verified Wardens endpoint.
+Serve only the generated dist/ directory at the web root. The default build disables indexing. Preview builds leave delivery off, even when WARDENS_FORM is set. Visitors can review a sample contact message or prepare, print and copy a project summary. Production builds include the approved Wardens.ca Formspree URL for contact, quote and multi-site enquiries. An explicitly empty WARDENS_FORM disables delivery. Live sends are restricted to the two Wardens.ca hostnames.
 
 - [Coverage](COVERAGE.md) lists the English and French paths and division actions.
 - [Deployment](DEPLOYMENT.md) covers production builds, form configuration, checks and rollback.

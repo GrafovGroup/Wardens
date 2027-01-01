@@ -14,6 +14,16 @@ for(const path of paths){
  assert(!seen.has(path),path)
  assert(html.includes('lang="'+lang+'-CA"'),path)
  assert.equal(html.match(/<h1[ >]/g)?.length,1,path)
+ for(const [img] of html.matchAll(/<img\b[^>]*>/g))assert(/\balt="[^"]+"/.test(img),'Missing description '+path)
+ assert(!/the illustration does not|illustrations show|l’image ne représente|les images illustrent|ai[- ]generated|généré[e]? par l[’']ia/i.test(html), 'Image notice '+path)
+ if(!production)assert(!html.includes('formspree.io/f/'),'Real endpoint in preview '+path)
+ if(['contact','quote','multi'].includes(id)){
+ const target=html.match(/data-endpoint="([^"]*)"/)?.[1]
+ assert.equal(target,production?process.env.WARDENS_FORM??'https://formspree.io/f/xrpkdwda':'',path)
+ assert(html.includes('href="tel:+18336969996"'),path)
+ if(id==='contact')assert(html.includes('id="contactForm" method="post"'),path)
+ }
+ if(id==='missing')assert.equal(get(lang==='fr'?'/fr/404.html':'/404.html'),html,path)
  const title=html.match(/<title>(.*?)<\/title>/)[1],desc=html.match(/name="description" content="([^"]+)"/)[1]
  assert(!titles.has(title),title);titles.add(title)
  assert(!descriptions.has(desc),desc);descriptions.add(desc)

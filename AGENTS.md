@@ -18,8 +18,8 @@ This repository contains the complete editable bilingual website. Begin with the
 - Run `npm test` after changes. If routes change, regenerate the matrix with `node verify.mjs --matrix` after building. Check desktop and mobile layouts, exact language counterparts, quote selections, printable summaries and career links when affected.
 - To check the production sitemap run `npm run build:production && npm run check`, then restore the preview with `npm run build`. These commands generate files locally.
 
-## Integration status at handoff
+## Integration status
 
-The owner plans to supply a Wardens-specific Formspree URL. Leave WARDENS_FORM unset for draft-only operation. With no endpoint, the visitor can print or copy a project summary. Contact details and live sends are disabled. A configured public endpoint is embedded during the build. Never use another brand's endpoint or commit private credentials.
+The owner supplied the Wardens-specific public Formspree URL and confirmed the project phone number. The production build uses that form by default. An explicitly empty WARDENS_FORM disables it. Preview builds omit all endpoints. Never use another brand’s form or commit private credentials.
 
-When the endpoint is supplied, review the delivery checks in DEPLOYMENT.md. Distinguish simulated tests from provider acceptance and confirmed inbox receipt. Verify phone routing separately. Live hosting, DNS, mail and search submissions are independent release tasks. The public repository excludes private commercial research and host-specific account settings.
+Keep tests network-free until the owner confirms mail forwarding is ready and authorizes delivery checks. Follow DEPLOYMENT.md for those checks. Distinguish simulated tests from provider acceptance and confirmed inbox receipt. Live hosting, DNS, mail and search submissions are independent release tasks.

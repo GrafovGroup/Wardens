@@ -127,3 +127,39 @@ header,footer,.skip,.crumbs,.related,.btn,.menu,.actions,.note,.lead img,.source
 .article{row-gap:40px}
 @media print{.worksheet input{display:none!important}.worksheet span{display:block;border-bottom:1px solid #555;min-height:35px;font-weight:400;overflow-wrap:anywhere}.worksheet{break-inside:avoid;margin-block:25px}.worksheet label{margin-bottom:12px}.worksheet .formgrid{display:grid;grid-template-columns:1fr 1fr}.check label{padding:9px 0}.check h2{margin-top:8px}}
 @media(max-width:680px){.worksheet label{margin-bottom:16px}.choice input{flex-shrink:0}.article{padding-bottom:1px}}
+
+/* Maintain the three-part hero composition on large monitors. */
+@media(min-width:1686px){
+ :root{--pad:4.45vw;--hero:clamp(735px,40vw,1080px)}
+ .hero picture{width:77%;left:0}
+ .intro h1{font-size:clamp(7.3rem,6.93vw,11rem)}
+ :lang(fr) .intro h1{font-size:clamp(6.43rem,6.1vw,9.7rem)}
+ .intro p{max-width:30em;font-size:clamp(1.32rem,1.25vw,1.65rem)}
+ .choice{padding:clamp(1.65rem,1.6vw,3rem);font-size:clamp(1rem,.9vw,1.4rem)}
+ .choice label{min-height:clamp(52px,3vw,80px)}
+ .choice legend{font-size:clamp(2rem,1.75vw,2.7rem)}
+ .choice button{height:clamp(51px,3vw,76px);font-size:1em}
+ .mainbar{min-height:clamp(86px,5vw,124px)}
+ .mainbar nav,:lang(fr) .mainbar nav{font-size:clamp(.9rem,.78vw,1.1rem)}
+ .logo img{width:clamp(235px,14vw,330px)}
+ .article>div:first-child{max-width:78ch}
+ .lead img{max-height:680px}
+ .multi>div{padding-block:clamp(3.1rem,4vw,7rem)}
+ .features article{grid-template-columns:minmax(0,40%) minmax(0,1fr)}
+ .features p{max-width:55ch}
+}
+.fallback{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding-block:1rem}
+.fallback a:not(.btn){text-decoration:underline}
+@media(scripting:none){.menu,.chev,#choice{display:none}}
+@media(max-width:940px){
+ .article{grid-template-columns:minmax(0,1fr)}
+ .lead>div,.checks label,.formgrid label,.grid,.sheet,.tick,.site{min-width:0;overflow-wrap:anywhere}
+ .lead h1,.cols h3,h2{overflow-wrap:anywhere}
+}
+.contact{margin-bottom:2rem}
+.contact .message{grid-column:1/-1}
+.contact a{text-decoration:underline;text-underline-offset:3px}
+.contact p,.project .sheet p{font-size:1rem;max-width:72ch}
+.contact p+p,.contact pre,.contact [role=status]{margin-top:1rem}
+[role=alert]:not(:empty){color:var(--red);font-weight:700;margin-block:1rem}
+.contact textarea{display:block;resize:vertical}
