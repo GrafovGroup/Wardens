@@ -7,9 +7,23 @@ const sitemap=[...get('/sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1
 const seen=new Map(), eligible=[], titles=new Set(), descriptions=new Set()
 const config=html=>JSON.parse(html.match(/id="page" type="application\/json">(.*?)<\/script>/)[1])
 const paths=['en','fr'].flatMap(l=>Object.values(config(get('/'+l+'/')).urls))
+const arrows=/[\u2190-\u21ff\u27a0-\u27bf\u27f0-\u27ff\u2900-\u297f\u2b00-\u2b11▲▼▶◀▸◂▴▾⌃⌄❮❯‹›«»]|&(?:[udlr]arr|[lr][as]quo);/iu
+const css=get('/style.css')
+assert.doesNotMatch(css,arrows)
+assert.doesNotMatch(get('/planner.js'),arrows)
+assert.doesNotMatch(css,/\.chev|rotate\(\s*45deg\)|select\s*\{[^}]*data:image\/svg/i)
+assert.match(css,/select\s*\{[^}]*appearance:\s*none/)
+assert.match(css,/summary\s*\{[^}]*list-style:\s*none/)
+assert.match(css,/::-webkit-details-marker\s*\{[^}]*display:\s*none/)
+assert.match(css,/::-webkit-inner-spin-button\s*\{[^}]*appearance:\s*none/)
 let refs=0
 for(const path of paths){
  const html=get(path),{id,urls,lang,options}=config(html),page=root+path
+ assert.doesNotMatch(html,arrows,path)
+ for(const name of ['fire','gear']){
+  assert(html.includes('aria-controls="topics-'+name+'"'),path)
+  assert(html.includes('id="topics-'+name+'"'),path)
+ }
  assert.equal(urls[id],path)
  assert(!seen.has(path),path)
  assert(html.includes('lang="'+lang+'-CA"'),path)

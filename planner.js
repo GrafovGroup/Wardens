@@ -15,17 +15,17 @@ const storage={
  }
 }
 const menu=$('.menu'),nav=$('#nav'),params=new URLSearchParams(location.search),key=params.get('service')
-function closeNav(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');$$('.chev').forEach(el=>el.setAttribute('aria-expanded','false'))}
+function closeNav(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');$$('.topics-toggle').forEach(el=>el.setAttribute('aria-expanded','false'))}
 menu.onclick=()=>{let open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open)}
-$$('.chev').forEach(el=>el.onclick=()=>{let open=el.getAttribute('aria-expanded')!=='true';$$('.chev').forEach(a=>a.setAttribute('aria-expanded',a===el&&open))})
-document.addEventListener('click',e=>{if(!e.target.closest('header'))closeNav();else if(!e.target.closest('.navitem'))$$('.chev').forEach(c=>c.setAttribute('aria-expanded','false'))})
+$$('.topics-toggle').forEach(el=>el.onclick=()=>{let open=el.getAttribute('aria-expanded')!=='true';$$('.topics-toggle').forEach(a=>a.setAttribute('aria-expanded',a===el&&open))})
+document.addEventListener('click',e=>{if(!e.target.closest('header'))closeNav();else if(!e.target.closest('.navitem'))$$('.topics-toggle').forEach(c=>c.setAttribute('aria-expanded','false'))})
 document.addEventListener('focusin',e=>{
  if(!e.target.closest('#nav,.menu'))return closeNav()
- for(const button of $$('.chev[aria-expanded=true]')){
+ for(const button of $$('.topics-toggle[aria-expanded=true]')){
   if(!button.closest('.navitem').contains(e.target))button.setAttribute('aria-expanded','false')
  }
 })
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){const open=$('.chev[aria-expanded=true]');if(open){open.setAttribute('aria-expanded','false');open.focus()}else if(nav.classList.contains('open')){closeNav();menu.focus()}}})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const open=$('.topics-toggle[aria-expanded=true]');if(open){open.setAttribute('aria-expanded','false');open.focus()}else if(nav.classList.contains('open')){closeNav();menu.focus()}}})
 const selector=$('#choice')
 if(['plans','training','chairs'].includes(id))storage.set('choice',id)
 for(const input of $$('.worksheet input'))input.oninput=()=>input.nextElementSibling.textContent=input.value
